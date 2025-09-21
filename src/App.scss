@@ -1,0 +1,38 @@
+.app {
+  height: 100vh;
+  font-size: 0.875rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(233, 224, 232);
+  padding: 1rem;
+  &-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    .audit-log-button-container {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      gap: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      width: calc(768px - 2rem);
+      font-size: 1rem;
+    }
+
+    @media (min-width: 1280px) {
+      width: calc(1280px - 2rem);
+      font-size: 1rem;
+      flex-direction: row;
+      gap: 1rem;
+      align-items: start;
+    }
+  }
+}
